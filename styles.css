@@ -1,0 +1,45 @@
+.workspace-leaf-content[data-type="vault-galaxy-view"] .view-content.vault-galaxy-view {
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+}
+.vault-galaxy-view canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+.vault-galaxy-view canvas.is-dragging { cursor: grabbing; }
+.vault-galaxy-view canvas.is-hovering { cursor: pointer; }
+.vault-galaxy-hud {
+  position: absolute;
+  left: 18px;
+  top: 14px;
+  pointer-events: none;
+  font-family: var(--font-interface);
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.vault-galaxy-hud b {
+  display: block;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  letter-spacing: 0.3em;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+.vault-galaxy-help {
+  position: absolute;
+  right: 18px;
+  bottom: 14px;
+  pointer-events: none;
+  font-family: var(--font-interface);
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 11px;
+  text-align: right;
+  line-height: 1.6;
+}
