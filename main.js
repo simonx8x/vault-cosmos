@@ -1,12 +1,12 @@
 'use strict';
 /*
- * Vault Galaxy – shows your vault as a rotating galaxy.
+ * Vault Cosmos – shows your vault as a rotating galaxy.
  * Center note in the middle, notes on tilted orbits, star dust in spiral arms.
  * Copyright (c) 2026 Simon Gufler – MIT License
  */
 const { Plugin, ItemView, PluginSettingTab, Setting, moment } = require('obsidian');
 
-const VIEW_TYPE = 'vault-galaxy-view';
+const VIEW_TYPE = 'vault-cosmos-view';
 const TAU = Math.PI * 2;
 
 const DEFAULT_SETTINGS = {
@@ -147,13 +147,13 @@ class GalaxyView extends ItemView {
 
   async onOpen() {
     const el = this.contentEl;
-    el.empty(); el.addClass('vault-galaxy-view');
+    el.empty(); el.addClass('vault-cosmos-view');
     this.canvas = el.createEl('canvas');
     this.ctx = this.canvas.getContext('2d');
-    const hud = el.createDiv({ cls: 'vault-galaxy-hud' });
+    const hud = el.createDiv({ cls: 'vault-cosmos-hud' });
     hud.createEl('b', { text: t('title').toUpperCase() });
     this.statsEl = hud.createSpan();
-    const help = el.createDiv({ cls: 'vault-galaxy-help' });
+    const help = el.createDiv({ cls: 'vault-cosmos-help' });
     help.createDiv({ text: t('help1') });
     help.createDiv({ text: t('help2') });
 
@@ -415,7 +415,7 @@ class GalaxySettingTab extends PluginSettingTab {
 }
 
 // ---------- Plugin ----------
-module.exports = class VaultGalaxyPlugin extends Plugin {
+module.exports = class VaultCosmosPlugin extends Plugin {
   async onload() {
     await this.loadSettings();
     this.registerView(VIEW_TYPE, leaf => new GalaxyView(leaf, this));

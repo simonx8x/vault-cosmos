@@ -1,10 +1,10 @@
-# Vault Galaxy
+# Vault Cosmos
 
 View your Obsidian vault as a rotating galaxy.
 
 Your home note shines as the sun in the middle. Every linked note becomes a star on a tilted orbit: main notes close to the core, deeper notes further out. Thousands of particles of star dust form spiral arms and rings around them.
 
-![Vault Galaxy](./screenshot.png)
+![Vault Cosmos](./screenshot.png)
 
 ## Features
 
@@ -20,7 +20,7 @@ Your home note shines as the sun in the middle. Every linked note becomes a star
 
 ## Usage
 
-1. Click the orbit icon in the ribbon, or run the command **Vault Galaxy: Open galaxy view**.
+1. Click the orbit icon in the ribbon, or run the command **Vault Cosmos: Open galaxy view**.
 2. Drag, scroll, and click around.
 
 ## Settings
@@ -38,17 +38,17 @@ Your home note shines as the sun in the middle. Every linked note becomes a star
 ### From Community plugins
 
 1. Open **Settings → Community plugins** and turn off restricted mode.
-2. Select **Browse**, search for **Vault Galaxy**, and select **Install**, then **Enable**.
+2. Select **Browse**, search for **Vault Cosmos**, and select **Install**, then **Enable**.
 
 ### Manually
 
 1. Download `main.js`, `manifest.json`, and `styles.css` from the [latest release](../../releases/latest).
-2. Create the folder `<your vault>/.obsidian/plugins/vault-galaxy/` and copy the three files into it.
-3. Reload Obsidian and enable **Vault Galaxy** under **Settings → Community plugins**.
+2. Create the folder `<your vault>/.obsidian/plugins/vault-cosmos/` and copy the three files into it.
+3. Reload Obsidian and enable **Vault Cosmos** under **Settings → Community plugins**.
 
 ## Privacy
 
-Vault Galaxy works fully offline. It only reads your note names and links from Obsidian's metadata cache and never sends data anywhere.
+Vault Cosmos works fully offline. It only reads your note names and links from Obsidian's metadata cache and never sends data anywhere.
 
 ## Performance
 
